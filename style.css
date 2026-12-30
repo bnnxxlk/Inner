@@ -15,3 +15,25 @@ label{display:block;font-weight:600;font-size:14px;min-width:0;margin:6px 0}inpu
 /* New mood illustrations: responsive, with actual vector eyes and mouths. */
 .moodface{display:inline-block;width:clamp(39px,12.4vw,60px);aspect-ratio:1;vertical-align:middle;flex:none;line-height:0}.moodface svg{display:block;width:100%;height:100%;overflow:visible}.moodface.large{width:72px}.moodface.tiny{width:30px}.moodpick button{gap:7px}.moodpick button.on .moodface{filter:drop-shadow(0 3px 4px #778ca52b)}
 @media(min-width:650px){.moodface{width:60px}.moodface.large{width:72px}.moodface.tiny{width:30px}}
+
+/* Flexible, calm practice workspace */
+.exercise-list{display:grid;gap:10px;margin:12px 0 20px}
+.exercise-card{width:100%;display:flex;align-items:center;text-align:left;gap:13px;border-radius:22px;padding:15px;min-height:90px;background:#f7fbf9;border:1px solid #ffffffb0;box-shadow:0 6px 20px #587c9710}
+.exercise-card.lilac{background:#eee9f8}.exercise-card.mint{background:#e2f1e9}.exercise-card.blue{background:#e2edf9}.exercise-card.peach{background:#f9eee2}
+.exercise-card .practice-icon{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:16px;background:#ffffffa8;font-size:23px}
+.exercise-copy{display:grid;gap:4px;flex:1;min-width:0;overflow-wrap:anywhere}
+.exercise-copy strong{font-size:16px;line-height:1.28}.exercise-copy>span{font-size:13px;line-height:1.35;color:var(--muted)}
+.exercise-copy small{font-size:11px;color:#566b7a}
+.exercise-card .chev{font-size:23px;flex:none;color:#64798b}
+.exercise-meta{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 14px}
+.exercise-meta span{font-size:12px;font-weight:600;background:#e6edf6;color:#4c657c;padding:6px 10px;border-radius:999px}
+.practice-steps{padding-left:22px;margin:12px 0 18px;line-height:1.55}.practice-steps li{padding-left:4px;margin:8px 0}
+.soft-note,.practice-phrase{background:#edf4f2;border-radius:15px;padding:13px 15px;margin:12px 0;overflow-wrap:anywhere}
+.soft-note p{margin:6px 0;white-space:pre-wrap}.soft-note ul{padding-left:20px;margin:8px 0;line-height:1.5}
+.practice-phrase{color:#355e60;font-size:16px;line-height:1.5;border-left:3px solid #9fc9c1}
+.practice-log,.forecast-card{padding:12px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.practice-log p{white-space:pre-wrap;margin:5px 0 10px}.practice-log .row,.forecast-card .row{flex-wrap:wrap}.forecast-card textarea{min-height:64px}
+.metric-value{font-size:21px;font-variant-numeric:tabular-nums;color:#4c6b7c}
+.positive-row{display:flex;align-items:center;gap:6px}.positive-row .positive-input{min-width:0;flex:1;margin:7px 0}.positive-row button{flex:none;padding:5px 10px;min-width:38px;min-height:44px}
+.practice-banner .progress-card{background:#ffffff80;margin:0}
+@media(max-width:350px){.exercise-card{gap:9px;padding:12px}.exercise-card .practice-icon{width:37px;height:37px}.exercise-copy strong{font-size:15px}}
